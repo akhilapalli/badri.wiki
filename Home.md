@@ -97,4 +97,75 @@ The IT system enables the following functions -
 * We are supposed to move to this
 * Shan is now taking care
 * Back end DB is exactly the same structure. 
-* 
+* GoDaddy.com does not support CFM; Daily Razor supports CFM; they might withdraw support. 
+* Dont break what works
+* Venkat Davarapalli 
+* helped with Oregon Center - Word Press front end; SalesForce backend; Google calendar
+* Velu already have licenses
+* Use SF as DB
+* Can write webservices
+* Integration
+* SF is like buying a Superjet when we need a camry
+* Rajiv
+* .NET platform
+* Use exactly the same platform 
+* Easy to migrate
+2 issues
+Integration with QB
+Annual process is tedious; several hours to migrate to next year.
+* SF - few; .NET lot of people available
+* Azure Cloud 5K credit for non-profits
+* What difference SF makes
+* Uniform level of standard established between centers
+* communication / information sharing
+* common platform - Badri, Yamunotri, Chicago, Peoria, Satellite centers
+*We need total operational support
+* CMW working with all the centers - not satisfactory
+* Need transport system
+* want to make a common standard
+* multi-tenant system
+* total list for national - we took it and are handling it
+* Technology should be Cost
+* use anubandha chatushtaya
+* we are trying to solve 3/4 problems
+* Transfer as it is to new system + Annual Processing, QB, PayPal, Mobile
+* Team of people between badri and yamunotri who will work together
+* Document what we need - Website, publicity, mailing list, BV apps, reports, events, social media
+* System development - functionality
+* Dont give us choices. we depend on that. 
+- moulin, shen
+* Prepare list of complete functionality
+* Need a working committee
+* V Palli will create document
+* Wireframes?
+* CCMT wants a standardized website
+* 5 years is available for CFM
+* Transition plan
+* CM Apps and API DB - BV apps, website, reports
+* List modules redesigned for each functional need
+* Document the whole process
+* Data Driven
+* everyone is looking for it
+* Pain points should be advanced (??)
+## April 8th
+* Call with Rajiv ji
+* Call with Swamiji
+* Call with Yamunotri
+* Call with Shankar ji
+* Defining functional modules
+* Modules for system development
+* Put together what I have
+* Spreadsheet with functionality
+* Retreats & Programs
+* Mahasamadhi 2018 - Looks good; reusable
+* Mobile App
+* Open source - version control system
+* App development 
+* Cannot set information
+* need to develop simple app
+* dont do piecemeal stuff
+* Expenditure - rich in resources, do not want to invest money, we want people to work it out, we should have a budget. 
+* service cost - dont expect it for free
+* mailing list management - 
+
+
