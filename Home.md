@@ -45,3 +45,24 @@ The IT system enables the following functions -
 
 12. Event Management and Coordination. 
  
+----------------------
+# Meeting Notes March 10
+
+* IT and Communications
+* Cost Benefit Analysis
+* Balavihar registration
+* Adult Study group registration
+* Collect and Maintain up to date data
+* Use data to promote CM events
+* We are starting from scratch each event, losing a lot of time
+* Focus on new members and new Ads
+* Other CM websites are more user / mobile friendly
+* Accounting functions are tedious
+* Lots of duplicate extra work
+* Younger generation wants everything on mobile device
+* Current system is old CFM
+* Collect Data Form 
+** BV Youth Camp, CSK Camp, Database, Payment (60-70% from Paypal); PayPal iworks one script in DB
+Paypal swipes -> sister account
+
+
