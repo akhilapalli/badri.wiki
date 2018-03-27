@@ -62,7 +62,39 @@ The IT system enables the following functions -
 * Younger generation wants everything on mobile device
 * Current system is old CFM
 * Collect Data Form 
-** BV Youth Camp, CSK Camp, Database, Payment (60-70% from Paypal); PayPal iworks one script in DB
-Paypal swipes -> sister account
+* BV Youth Camp, CSK Camp, Database, Payment (60-70% from Paypal); PayPal iworks one script in DB
+* Bookstore - we do not collect purchaser info - it cannot be used for donations. 
+* Paypal swipes -> sister account (Amount should match)
+* money stays in paypal
+* every few weeks we transfer it to Badri checking account
+* We do collect data from DB and export it to Excel sheets
+* Send email to accounting with spreadsheets
+* all bookstore payments, tix swipes separate line items in Excel sheets. 
 
+#Tix.com
+* payment comes to sister account
+* recently created Tix category in Paypal swipes
 
+# Lunch money, Hundi - usually cash
+* some people pay by cash
+* 25% pay by cheque
+* Suresh ji enters in DB
+* Usha ji deposits in 5/3 bank
+* Sarita Mahapatra
+* There are some donations that are not in DB
+* They are in DB
+* Sometimes the data does not come back from PayPal. Need to enter manually. 
+* Unique transaction ID created in DB
+* sent toPayPal; payment done.
+* Our script is called with transaction ID by PayPal.
+* Book store transactions - we moved from PayPal to Square about 1.5 years ago which sends it directly to our bank. 
+* payPal sends directly to bank account
+* Third party apps available to send data directly to QuickBooks
+* Current system is done in CFM
+* Venkat's company fixed an issue that made it not work for iPhone
+* New Technology -> Java / Venkat created - not living in the area anymore. 
+* Yamunotri spent money
+* We are supposed to move to this
+* Shan is now taking care
+* Back end DB is exactly the same structure. 
+* 
