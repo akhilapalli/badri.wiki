@@ -165,7 +165,14 @@ Annual process is tedious; several hours to migrate to next year.
 * need to develop simple app
 * dont do piecemeal stuff
 * Expenditure - rich in resources, do not want to invest money, we want people to work it out, we should have a budget. 
-* service cost - dont expect it for free
-* mailing list management - 
+* Service cost - dont expect it for free
+## Mailing list management - MailChimp - 
+* surviving not paying any money by doing back end work. 
+* Unsubscribe issues
+* 500 emails at a time is free
+## Next
+* Updating
+* Confidentiality
+* Associate it with phone number and address
 
 
